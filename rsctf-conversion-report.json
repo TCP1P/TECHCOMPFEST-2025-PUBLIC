@@ -57,10 +57,9 @@
       "category": "Reverse",
       "source": "finals/Reverse/Secure Server 2.0/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Reverse/Secure%20Server%202.0",
-      "type": "StaticAttachment",
+      "type": "DynamicContainer",
       "warnings": [
-        "container package was not safely portable; imported as an archived attachment",
-        "no player attachment files were present"
+        "no literal flag could be recovered; organizer review required"
       ],
       "manifest": "finals/Jeopardy/Reverse/secure-server-2-0/challenge.yaml"
     },
@@ -221,8 +220,10 @@
       "category": "Web",
       "source": "quals/Web/solid-blog/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/solid-blog",
-      "type": "StaticContainer",
-      "warnings": [],
+      "type": "DynamicContainer",
+      "warnings": [
+        "flag recovered from the archived challenge tree"
+      ],
       "manifest": "quals/Jeopardy/Web/solid-blog/challenge.yaml"
     },
     {
@@ -230,8 +231,10 @@
       "category": "Web",
       "source": "quals/Web/solid-solid-solid/challenge.yaml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/solid-solid-solid",
-      "type": "StaticContainer",
-      "warnings": [],
+      "type": "DynamicContainer",
+      "warnings": [
+        "no literal flag could be recovered; organizer review required"
+      ],
       "manifest": "quals/Jeopardy/Web/solid-solid-solid-mentor/challenge.yaml"
     }
   ]

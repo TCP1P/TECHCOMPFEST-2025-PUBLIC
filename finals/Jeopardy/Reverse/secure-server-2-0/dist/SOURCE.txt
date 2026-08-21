@@ -1,5 +1,0 @@
-Secure Server 2.0
-
-Original source: https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Reverse/Secure%20Server%202.0
-
-Local archive note: no player attachment files were present.

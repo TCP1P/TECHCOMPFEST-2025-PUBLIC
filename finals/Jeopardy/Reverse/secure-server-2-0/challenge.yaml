@@ -8,11 +8,14 @@ description: 'I just deployed my web using an open-source server, this time my g
   ---
 
   Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Reverse/Secure%20Server%202.0).'
-type: StaticAttachment
+type: DynamicContainer
 category: Reverse
 minScoreRate: 0.25
 difficulty: 5
 disableBloodBonus: false
-flags:
-- TCF{4n0th3r_b4ckd00r_f0r_4n0th3r_d4y}
-provide: dist
+flagTemplate: TCF{secure_server_2_66597c53_[TEAM_HASH]}
+container:
+  memoryLimit: 500
+  cpuCount: 1
+  exposePort: 8000
+  enableTrafficCapture: false

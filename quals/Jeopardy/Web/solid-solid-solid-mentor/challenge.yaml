@@ -12,16 +12,14 @@ description: 'dimas: Apa ya bagusnya buat UI buat challengenya? waifu dah pernah
   ---
 
   Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/solid-solid-solid).'
-type: StaticContainer
+type: DynamicContainer
 category: Web
 minScoreRate: 0.25
 difficulty: 5
 disableBloodBonus: false
-flags:
-- TCF{flask_is_dead_now_by_simple_dos}
+flagTemplate: TCF{solid_solid_solid_mentor_47db52ad_[TEAM_HASH]}
 container:
   memoryLimit: 50
   cpuCount: 1
   exposePort: 5000
   enableTrafficCapture: false
-  enableSharedContainer: false
