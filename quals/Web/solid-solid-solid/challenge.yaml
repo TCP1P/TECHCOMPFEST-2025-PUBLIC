@@ -9,10 +9,7 @@ description: |
 
   mentor: Solid solid solid
 
-type: "StaticContainer"
-
-flags:
-  - "TCF{flask_is_dead_now_by_simple_dos}"
+type: "DynamicContainer"
 
 value: 1000
 
@@ -21,6 +18,7 @@ provide: "./dist"
 #  - dos
 
 container:
+    flagTemplate: "TCF{solid_solid_solid_mentor_47db52ad_[TEAM_HASH]}"
     containerImage: "{{.slug}}:latest"
     memoryLimit: 50
     cpuCount: 0.50

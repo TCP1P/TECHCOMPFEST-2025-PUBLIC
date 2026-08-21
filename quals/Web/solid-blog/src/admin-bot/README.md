@@ -31,7 +31,7 @@ while utilizing Puppeteer to simulate web browser behavior.
         APPNAME: YourAppName
         APPURL: YourAppURL
         APPURLREGEX: YourAppURLRegex
-        APPFLAG: dev{flag}
+        APPFLAG: fake{flag}
         APPLIMIT: 2
         APPLIMITTIME: 60
     ...snip...

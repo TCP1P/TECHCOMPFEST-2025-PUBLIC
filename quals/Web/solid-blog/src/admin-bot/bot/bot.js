@@ -2,11 +2,16 @@ const { chromium, firefox, webkit } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
+const appFlag = process.env['APPFLAG'];
+if (!appFlag) {
+    throw new Error('APPFLAG is required');
+}
+
 const CONFIG = {
     APPNAME: process.env['APPNAME'] || "Admin",
     APPURL: process.env['APPURL'] || "http://172.17.0.1",
     APPURLREGEX: process.env['APPURLREGEX'] || "^.*$",
-    APPFLAG: process.env['APPFLAG'] || "dev{flag}",
+    APPFLAG: appFlag,
     APPLIMITTIME: Number(process.env['APPLIMITTIME'] || "60"),
     APPLIMIT: Number(process.env['APPLIMIT'] || "5"),
     APPEXTENSIONS: (() => {
@@ -22,7 +27,7 @@ const CONFIG = {
     APPBROWSER: process.env['BROWSER'] || 'chromium'
 };
 
-console.table(CONFIG);
+console.table({ ...CONFIG, APPFLAG: '[redacted]' });
 
 function sleep(s) {
     return new Promise((resolve) => setTimeout(resolve, s));
