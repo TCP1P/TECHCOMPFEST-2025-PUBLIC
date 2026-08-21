@@ -4,16 +4,14 @@
 name: "Solid Blog"
 author: "53buahapel"
 description: "Komunitas kami baru membangun website, yang pastinya sangat secure karena ada WAF nya. Namun hal ini ga bisa jadi acuan si.Tolong yang admin kasi tau kalo masi ada bug dengan report ke endpoint `/report/` e.g `http://domain:port/report/`."
-type: "StaticContainer"
-
-flags:
-  - "TCF{kami_suka_kucing_karena_mereka_lucu_dan_imut}"
+type: "DynamicContainer"
 
 value: 1000
 
 provide: "./dist"
 
 container:
+    flagTemplate: "TCF{solid_blog_a49bbf24_[TEAM_HASH]}"
     containerImage: "{{.slug}}:latest"
     memoryLimit: 1024
     cpuCount: 1

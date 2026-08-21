@@ -29,15 +29,10 @@ RUN npx playwright install $BROWSER
 RUN mkdir /app
 COPY --from=deps /app/node_modules /app/node_modules
 COPY ./admin-bot/bot/ /app
+COPY ./start.sh /app/start.sh
+RUN chmod 755 /app/start.sh
 
 ENV APPURLREGEX=^http(|s)://.*$
 ENV APPURL=http://localhost:80
-ENV APPFLAG=TCF{kami_suka_kucing_karena_mereka_lucu_dan_imut}
 
-CMD node /app/index.js & \
-    service php8.2-fpm start && \
-    service mariadb start && \
-    mysql -u root -e "CREATE DATABASE IF NOT EXISTS secret;" && \
-    mysql -u root -e "CREATE USER 'username'@'%' IDENTIFIED BY 'password';" && \
-    mysql -u root -e "GRANT ALL PRIVILEGES ON secret.* TO 'username'@'%';" && \
-    nginx -g 'daemon off;'
+CMD ["/app/start.sh"]
