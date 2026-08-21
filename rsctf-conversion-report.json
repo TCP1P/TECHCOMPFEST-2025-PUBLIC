@@ -61,7 +61,7 @@
       "warnings": [
         "no literal flag could be recovered; organizer review required"
       ],
-      "manifest": "finals/Jeopardy/Reverse/secure-server-2-0/challenge.yaml"
+      "manifest": "finals/Jeopardy/Reverse/secure-server-2-0-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "Crew DB",
@@ -224,7 +224,7 @@
       "warnings": [
         "flag recovered from the archived challenge tree"
       ],
-      "manifest": "quals/Jeopardy/Web/solid-blog/challenge.yaml"
+      "manifest": "quals/Jeopardy/Web/solid-blog-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "\"Solid Solid Solid\" ~ mentor",
@@ -235,7 +235,7 @@
       "warnings": [
         "no literal flag could be recovered; organizer review required"
       ],
-      "manifest": "quals/Jeopardy/Web/solid-solid-solid-mentor/challenge.yaml"
+      "manifest": "quals/Jeopardy/Web/solid-solid-solid-mentor-rsctf-dynamic/challenge.yaml"
     }
   ]
 }
