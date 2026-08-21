@@ -1,0 +1,16 @@
+name: Secure Login 2.0
+author: aimardcr
+description: 'Login with `admin:admin` to get the flag, but it''s not that easy this time.
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Reverse/Secure%20Login%202.0).'
+type: StaticAttachment
+category: Reverse
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flags:
+- TCF{we-need-more-end-to-end-encryption-challenges-in-ctfs-tbh}
+provide: dist

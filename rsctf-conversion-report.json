@@ -1,0 +1,238 @@
+{
+  "sourceRepository": "TCP1P/TECHCOMPFEST-2025-PUBLIC",
+  "targetRepository": "TCP1P/TECHCOMPFEST-2025-PUBLIC",
+  "private": false,
+  "events": [
+    "TECHCOMPFEST CTF 2025 — Qualifiers",
+    "TECHCOMPFEST CTF 2025 — Finals"
+  ],
+  "challenges": [
+    {
+      "name": "Bunny Hop",
+      "category": "Crypto",
+      "source": "finals/Crypto/bunny-hop/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Crypto/bunny-hop",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "finals/Jeopardy/Crypto/bunny-hop/challenge.yaml"
+    },
+    {
+      "name": "Ez Encryption",
+      "category": "Crypto",
+      "source": "finals/Crypto/ez-encryption/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Crypto/ez-encryption",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "finals/Jeopardy/Crypto/ez-encryption/challenge.yaml"
+    },
+    {
+      "name": "My Little Pony: Friendship is Magic",
+      "category": "Pwn",
+      "source": "finals/Pwn/ponyos/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Pwn/ponyos",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "finals/Jeopardy/Pwn/my-little-pony-friendship-is-magic/challenge.yaml"
+    },
+    {
+      "name": "sizenot",
+      "category": "Pwn",
+      "source": "finals/Pwn/sizenot/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Pwn/sizenot",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "finals/Jeopardy/Pwn/sizenot/challenge.yaml"
+    },
+    {
+      "name": "Secure Login 2.0",
+      "category": "Reverse",
+      "source": "finals/Reverse/Secure Login 2.0/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Reverse/Secure%20Login%202.0",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "finals/Jeopardy/Reverse/secure-login-2-0/challenge.yaml"
+    },
+    {
+      "name": "Secure Server 2.0",
+      "category": "Reverse",
+      "source": "finals/Reverse/Secure Server 2.0/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Reverse/Secure%20Server%202.0",
+      "type": "StaticAttachment",
+      "warnings": [
+        "container package was not safely portable; imported as an archived attachment",
+        "no player attachment files were present"
+      ],
+      "manifest": "finals/Jeopardy/Reverse/secure-server-2-0/challenge.yaml"
+    },
+    {
+      "name": "Crew DB",
+      "category": "Web",
+      "source": "finals/Web/Crew DB/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Web/Crew%20DB",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "finals/Jeopardy/Web/crew-db/challenge.yaml"
+    },
+    {
+      "name": "Malas Membuat Framework",
+      "category": "Web",
+      "source": "finals/Web/Malas Membuat Framework/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Web/Malas%20Membuat%20Framework",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "finals/Jeopardy/Web/malas-membuat-framework/challenge.yaml"
+    },
+    {
+      "name": "4j",
+      "category": "Crypto",
+      "source": "quals/Crypto/4j/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Crypto/4j",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "quals/Jeopardy/Crypto/4j/challenge.yaml"
+    },
+    {
+      "name": "Yowai Kagi",
+      "category": "Crypto",
+      "source": "quals/Crypto/yowai-kagi/challenge.yaml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Crypto/yowai-kagi",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "quals/Jeopardy/Crypto/yowai-kagi/challenge.yaml"
+    },
+    {
+      "name": "Zero knowledge RSA?",
+      "category": "Crypto",
+      "source": "quals/Crypto/zero-rsa/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Crypto/zero-rsa",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "quals/Jeopardy/Crypto/zero-knowledge-rsa/challenge.yaml"
+    },
+    {
+      "name": "HatiHati",
+      "category": "Forensics",
+      "source": "quals/Forensics/HatiHati/challenge.yaml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Forensics/HatiHati",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "quals/Jeopardy/Forensics/hatihati/challenge.yaml"
+    },
+    {
+      "name": "pemanasan",
+      "category": "Forensics",
+      "source": "quals/Forensics/pemanasan/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Forensics/pemanasan",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "quals/Jeopardy/Forensics/pemanasan/challenge.yaml"
+    },
+    {
+      "name": "winrarPRO",
+      "category": "Forensics",
+      "source": "quals/Forensics/winrarPRO/challenge.yaml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Forensics/winrarPRO",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "quals/Jeopardy/Forensics/winrarpro/challenge.yaml"
+    },
+    {
+      "name": "ezfs",
+      "category": "Pwn",
+      "source": "quals/Pwn/ezfs/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Pwn/ezfs",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "quals/Jeopardy/Pwn/ezfs/challenge.yaml"
+    },
+    {
+      "name": "ezpu",
+      "category": "Pwn",
+      "source": "quals/Pwn/ezpu/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Pwn/ezpu",
+      "type": "StaticAttachment",
+      "warnings": [
+        "attachment archive exceeds RSCTF's per-file limit"
+      ],
+      "manifest": "quals/Jeopardy/Pwn/ezpu/challenge.yaml"
+    },
+    {
+      "name": "ret2win",
+      "category": "Pwn",
+      "source": "quals/Pwn/ret2win/challenge.yaml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Pwn/ret2win",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "quals/Jeopardy/Pwn/ret2win/challenge.yaml"
+    },
+    {
+      "name": "Secure Login",
+      "category": "Reverse",
+      "source": "quals/Reverse/Secure Login/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Reverse/Secure%20Login",
+      "type": "StaticAttachment",
+      "warnings": [
+        "no player attachment files were present"
+      ],
+      "manifest": "quals/Jeopardy/Reverse/secure-login/challenge.yaml"
+    },
+    {
+      "name": "Secure Server",
+      "category": "Reverse",
+      "source": "quals/Reverse/Secure Server/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Reverse/Secure%20Server",
+      "type": "StaticAttachment",
+      "warnings": [
+        "no player attachment files were present"
+      ],
+      "manifest": "quals/Jeopardy/Reverse/secure-server/challenge.yaml"
+    },
+    {
+      "name": "Mini Rev",
+      "category": "Reverse",
+      "source": "quals/Reverse/mini-rev/challenge.yaml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Reverse/mini-rev",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "quals/Jeopardy/Reverse/mini-rev/challenge.yaml"
+    },
+    {
+      "name": "Exxxxed",
+      "category": "Web",
+      "source": "quals/Web/exxxxed/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/exxxxed",
+      "type": "StaticAttachment",
+      "warnings": [
+        "no player attachment files were present"
+      ],
+      "manifest": "quals/Jeopardy/Web/exxxxed/challenge.yaml"
+    },
+    {
+      "name": "PDF Generator",
+      "category": "Web",
+      "source": "quals/Web/pdf-generator/challenge.yaml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/pdf-generator",
+      "type": "StaticAttachment",
+      "warnings": [],
+      "manifest": "quals/Jeopardy/Web/pdf-generator/challenge.yaml"
+    },
+    {
+      "name": "Solid Blog",
+      "category": "Web",
+      "source": "quals/Web/solid-blog/challenge.yml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/solid-blog",
+      "type": "StaticContainer",
+      "warnings": [],
+      "manifest": "quals/Jeopardy/Web/solid-blog/challenge.yaml"
+    },
+    {
+      "name": "\"Solid Solid Solid\" ~ mentor",
+      "category": "Web",
+      "source": "quals/Web/solid-solid-solid/challenge.yaml",
+      "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/solid-solid-solid",
+      "type": "StaticContainer",
+      "warnings": [],
+      "manifest": "quals/Jeopardy/Web/solid-solid-solid-mentor/challenge.yaml"
+    }
+  ]
+}

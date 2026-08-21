@@ -1,0 +1,21 @@
+name: Solid Blog
+author: 53buahapel
+description: 'Komunitas kami baru membangun website, yang pastinya sangat secure karena ada WAF nya. Namun hal ini ga bisa jadi acuan si.Tolong yang admin kasi tau kalo masi ada bug dengan report ke endpoint `/report/` e.g `http://domain:port/report/`.
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/solid-blog).'
+type: StaticContainer
+category: Web
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flags:
+- TCF{kami_suka_kucing_karena_mereka_lucu_dan_imut}
+container:
+  memoryLimit: 1024
+  cpuCount: 1
+  exposePort: 80
+  enableTrafficCapture: false
+  enableSharedContainer: false

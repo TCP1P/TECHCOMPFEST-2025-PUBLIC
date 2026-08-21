@@ -1,0 +1,19 @@
+name: HatiHati
+author: daffainfo
+description: 'Bruh, someone just hacked my website >:(, help me answer these questions
+
+
+  Connect: http://{{.host}}:32128
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Forensics/HatiHati).'
+type: StaticAttachment
+category: Forensics
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flags:
+- TCF{congrats_you_just_analyzed_nginx_log!!!}
+provide: dist

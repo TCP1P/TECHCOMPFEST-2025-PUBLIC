@@ -1,0 +1,16 @@
+name: Ez Encryption
+author: BerlianGabriel
+description: 'Trust me you don''t need to know math to solve this ;)
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Crypto/ez-encryption).'
+type: StaticAttachment
+category: Crypto
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flags:
+- TCF{encrypting_predictable_plaintext_with_linear_PRNG_is_bad_a3f4c9d8e7b6a1c2}
+provide: dist

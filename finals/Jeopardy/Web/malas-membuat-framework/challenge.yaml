@@ -1,0 +1,22 @@
+name: Malas Membuat Framework
+author: dimas
+description: 'Malas membuat framework, akhirnya menggunakan yang anti mainstream.
+
+
+  Server: http://{{ .host }}:62894
+
+
+  Bot   : http://{{ .host }}:50078
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Web/Malas%20Membuat%20Framework).'
+type: StaticAttachment
+category: Web
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flags:
+- TCF{1nj3k51_format_tipe_string_di_browser}
+provide: dist

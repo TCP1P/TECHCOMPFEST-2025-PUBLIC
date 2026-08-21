@@ -1,0 +1,19 @@
+name: PDF Generator
+author: daffainfo
+description: 'Aku membuat sebuah web sederhana untuk membuat file PDF. Namun, aku agak khawatir jika terdapat bug, karena aku membuat web ini dalam 1 hari saja.
+
+
+  Connect: http://{{.host}}:10012
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/pdf-generator).'
+type: StaticAttachment
+category: Web
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flags:
+- TCF{P3N71n9nY4_M3M84C4_d0kUM3n74S1_PDFT3X}
+provide: dist

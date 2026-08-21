@@ -1,0 +1,5 @@
+Secure Login
+
+Original source: https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Reverse/Secure%20Login
+
+Local archive note: no player attachment files were present.
