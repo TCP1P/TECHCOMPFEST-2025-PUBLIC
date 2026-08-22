@@ -1,0 +1,22 @@
+name: Secure Server
+author: aimardcr
+description: 'I just deployed my web using an open-source server, nothing could ever go wrong right?
+
+
+  URL: http://localhost:8082/
+
+
+  ---
+
+  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Reverse/Secure%20Server).'
+type: DynamicContainer
+category: Reverse
+minScoreRate: 0.25
+difficulty: 5
+disableBloodBonus: false
+flagTemplate: TCF{secure_server__________[TEAM_HASH]}
+container:
+  memoryLimit: 128
+  cpuCount: 1
+  exposePort: 8000
+  enableTrafficCapture: false

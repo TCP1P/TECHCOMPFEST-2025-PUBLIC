@@ -12,9 +12,15 @@
       "category": "Crypto",
       "source": "finals/Crypto/bunny-hop/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Crypto/bunny-hop",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "finals/Jeopardy/Crypto/bunny-hop/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'TCF{bunny_hop_______________[TEAM_HASH]}'",
+        "dynamic flag delivery uses the raw flag artifact adapter",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
+      ],
+      "manifest": "finals/Jeopardy/Crypto/bunny-hop-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "Ez Encryption",
@@ -22,6 +28,7 @@
       "source": "finals/Crypto/ez-encryption/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Crypto/ez-encryption",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "finals/Jeopardy/Crypto/ez-encryption/challenge.yaml"
     },
@@ -30,18 +37,30 @@
       "category": "Pwn",
       "source": "finals/Pwn/ponyos/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Pwn/ponyos",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "finals/Jeopardy/Pwn/my-little-pony-friendship-is-magic/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'TCF{my_little_pony_friend[TEAM_HASH]}'",
+        "dynamic flag delivery proven through archived full flag literal",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
+      ],
+      "manifest": "finals/Jeopardy/Pwn/my-little-pony-friendship-is-magic-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "sizenot",
       "category": "Pwn",
       "source": "finals/Pwn/sizenot/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Pwn/sizenot",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "finals/Jeopardy/Pwn/sizenot/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'TCF{sizenot__________________________________[TEAM_HASH]}'",
+        "dynamic flag delivery proven through archived full flag literal",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
+      ],
+      "manifest": "finals/Jeopardy/Pwn/sizenot-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "Secure Login 2.0",
@@ -49,6 +68,7 @@
       "source": "finals/Reverse/Secure Login 2.0/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Reverse/Secure%20Login%202.0",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "finals/Jeopardy/Reverse/secure-login-2-0/challenge.yaml"
     },
@@ -58,9 +78,8 @@
       "source": "finals/Reverse/Secure Server 2.0/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Reverse/Secure%20Server%202.0",
       "type": "DynamicContainer",
-      "warnings": [
-        "no literal flag could be recovered; organizer review required"
-      ],
+      "runtimeReason": null,
+      "warnings": [],
       "manifest": "finals/Jeopardy/Reverse/secure-server-2-0-rsctf-dynamic/challenge.yaml"
     },
     {
@@ -69,6 +88,7 @@
       "source": "finals/Web/Crew DB/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Web/Crew%20DB",
       "type": "StaticAttachment",
+      "runtimeReason": "Compose declares 2 services; the production Docker backend supports one service per DynamicContainer",
       "warnings": [],
       "manifest": "finals/Jeopardy/Web/crew-db/challenge.yaml"
     },
@@ -78,6 +98,7 @@
       "source": "finals/Web/Malas Membuat Framework/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Web/Malas%20Membuat%20Framework",
       "type": "StaticAttachment",
+      "runtimeReason": "Compose declares 2 services; the production Docker backend supports one service per DynamicContainer",
       "warnings": [],
       "manifest": "finals/Jeopardy/Web/malas-membuat-framework/challenge.yaml"
     },
@@ -86,9 +107,15 @@
       "category": "Crypto",
       "source": "quals/Crypto/4j/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Crypto/4j",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "quals/Jeopardy/Crypto/4j/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'TCF{4j___________[TEAM_HASH]}'",
+        "dynamic flag delivery proven through archived full flag literal",
+        "dynamic runtime compatibility rewrote 2 archived flag occurrence(s)"
+      ],
+      "manifest": "quals/Jeopardy/Crypto/4j-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "Yowai Kagi",
@@ -96,6 +123,7 @@
       "source": "quals/Crypto/yowai-kagi/challenge.yaml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Crypto/yowai-kagi",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "quals/Jeopardy/Crypto/yowai-kagi/challenge.yaml"
     },
@@ -104,18 +132,30 @@
       "category": "Crypto",
       "source": "quals/Crypto/zero-rsa/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Crypto/zero-rsa",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "quals/Jeopardy/Crypto/zero-knowledge-rsa/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'TCF{zero_knowledge_rsa________________________[TEAM_HASH]}'",
+        "dynamic flag delivery uses the raw flag artifact adapter",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
+      ],
+      "manifest": "quals/Jeopardy/Crypto/zero-knowledge-rsa-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "HatiHati",
       "category": "Forensics",
       "source": "quals/Forensics/HatiHati/challenge.yaml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Forensics/HatiHati",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "quals/Jeopardy/Forensics/hatihati/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'TCF{hatihati_______________[TEAM_HASH]}'",
+        "dynamic flag delivery proven through archived full flag literal",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
+      ],
+      "manifest": "quals/Jeopardy/Forensics/hatihati-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "pemanasan",
@@ -123,6 +163,7 @@
       "source": "quals/Forensics/pemanasan/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Forensics/pemanasan",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "quals/Jeopardy/Forensics/pemanasan/challenge.yaml"
     },
@@ -132,6 +173,7 @@
       "source": "quals/Forensics/winrarPRO/challenge.yaml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Forensics/winrarPRO",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "quals/Jeopardy/Forensics/winrarpro/challenge.yaml"
     },
@@ -140,51 +182,75 @@
       "category": "Pwn",
       "source": "quals/Pwn/ezfs/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Pwn/ezfs",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "quals/Jeopardy/Pwn/ezfs/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'TCF{ezfs_______[TEAM_HASH]}'",
+        "dynamic flag delivery proven through archived full flag literal",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
+      ],
+      "manifest": "quals/Jeopardy/Pwn/ezfs-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "ezpu",
       "category": "Pwn",
       "source": "quals/Pwn/ezpu/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Pwn/ezpu",
-      "type": "StaticAttachment",
+      "type": "DynamicContainer",
+      "runtimeReason": null,
       "warnings": [
-        "attachment archive exceeds RSCTF's per-file limit"
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'TCF{ezpu________________________________[TEAM_HASH]}'",
+        "dynamic flag delivery uses the gzip cpio flag image adapter",
+        "dynamic runtime compatibility rewrote 0 archived flag occurrence(s)"
       ],
-      "manifest": "quals/Jeopardy/Pwn/ezpu/challenge.yaml"
+      "manifest": "quals/Jeopardy/Pwn/ezpu-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "ret2win",
       "category": "Pwn",
       "source": "quals/Pwn/ret2win/challenge.yaml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Pwn/ret2win",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "quals/Jeopardy/Pwn/ret2win/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'TCP1P{ret2win____________________[TEAM_HASH]}'",
+        "dynamic flag delivery proven through archived full flag literal",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
+      ],
+      "manifest": "quals/Jeopardy/Pwn/ret2win-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "Secure Login",
       "category": "Reverse",
       "source": "quals/Reverse/Secure Login/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Reverse/Secure%20Login",
-      "type": "StaticAttachment",
+      "type": "DynamicContainer",
+      "runtimeReason": null,
       "warnings": [
-        "no player attachment files were present"
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'TCF{secure_login____________________________________[TEAM_HASH]}'",
+        "dynamic flag delivery uses the login success response adapter",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
       ],
-      "manifest": "quals/Jeopardy/Reverse/secure-login/challenge.yaml"
+      "manifest": "quals/Jeopardy/Reverse/secure-login-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "Secure Server",
       "category": "Reverse",
       "source": "quals/Reverse/Secure Server/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Reverse/Secure%20Server",
-      "type": "StaticAttachment",
+      "type": "DynamicContainer",
+      "runtimeReason": null,
       "warnings": [
-        "no player attachment files were present"
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'TCF{secure_server__________[TEAM_HASH]}'",
+        "dynamic flag delivery proven through archived full flag literal",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
       ],
-      "manifest": "quals/Jeopardy/Reverse/secure-server/challenge.yaml"
+      "manifest": "quals/Jeopardy/Reverse/secure-server-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "Mini Rev",
@@ -192,6 +258,7 @@
       "source": "quals/Reverse/mini-rev/challenge.yaml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Reverse/mini-rev",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [],
       "manifest": "quals/Jeopardy/Reverse/mini-rev/challenge.yaml"
     },
@@ -201,6 +268,7 @@
       "source": "quals/Web/exxxxed/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/exxxxed",
       "type": "StaticAttachment",
+      "runtimeReason": "Docker context exceeds the portable size/file limits or contains a symlink",
       "warnings": [
         "no player attachment files were present"
       ],
@@ -211,9 +279,15 @@
       "category": "Web",
       "source": "quals/Web/pdf-generator/challenge.yaml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/pdf-generator",
-      "type": "StaticAttachment",
-      "warnings": [],
-      "manifest": "quals/Jeopardy/Web/pdf-generator/challenge.yaml"
+      "type": "DynamicContainer",
+      "runtimeReason": null,
+      "warnings": [
+        "portable single-service Docker runtime promoted from 'StaticAttachment' to DynamicContainer",
+        "generated per-team flag template 'TCF{pdf_generator________[TEAM_HASH]}'",
+        "dynamic flag delivery proven through archived full flag literal",
+        "dynamic runtime compatibility rewrote 1 archived flag occurrence(s)"
+      ],
+      "manifest": "quals/Jeopardy/Web/pdf-generator-rsctf-dynamic/challenge.yaml"
     },
     {
       "name": "Solid Blog",
@@ -221,6 +295,7 @@
       "source": "quals/Web/solid-blog/challenge.yml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/solid-blog",
       "type": "DynamicContainer",
+      "runtimeReason": null,
       "warnings": [
         "flag recovered from the archived challenge tree"
       ],
@@ -232,9 +307,8 @@
       "source": "quals/Web/solid-solid-solid/challenge.yaml",
       "sourceUrl": "https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/quals/Web/solid-solid-solid",
       "type": "DynamicContainer",
-      "warnings": [
-        "no literal flag could be recovered; organizer review required"
-      ],
+      "runtimeReason": null,
+      "warnings": [],
       "manifest": "quals/Jeopardy/Web/solid-solid-solid-mentor-rsctf-dynamic/challenge.yaml"
     }
   ]
