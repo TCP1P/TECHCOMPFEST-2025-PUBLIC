@@ -3,17 +3,21 @@ author: daffainfo
 description: 'The Professor for the ultimate digital heist, you must access his Cyber Heist Crew Database to uncover the roles and expertise of each specialist on his team. Break through the system''s defenses to gather intel and get one step closer to the vault.
 
 
-  Connect: http://{{.host}}:10012
+  Start your personal instance and open its HTTP endpoint.
 
 
   ---
 
-  Historical archive converted for RSCTF practice. Original service endpoints may no longer be online. [Review the source challenge](https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Web/Crew%20DB).'
-type: StaticAttachment
+  Historical archive converted for RSCTF practice. [Review the source challenge](https://github.com/TCP1P/TECHCOMPFEST-2025-PUBLIC/tree/main/finals/Web/Crew%20DB).'
+type: DynamicContainer
 category: Web
-minScoreRate: 0.25
+minScoreRate: 0.01
 difficulty: 5
 disableBloodBonus: false
-flags:
-- TCF{sqli_biasalah_ini_A319CF31FB4C0}
+flagTemplate: TCF{sqli_biasalah_ini_[TEAM_HASH]}
 provide: dist
+container:
+  memoryLimit: 512
+  cpuCount: 1
+  exposePort: 1337
+  enableTrafficCapture: false
